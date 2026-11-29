@@ -47,10 +47,10 @@
 
   <!-- Quote Body -->
   <text class="quote-text">
-    <tspan x="42" y="78">After you finish the first 90% of a project, you have</tspan>
-<tspan x="42" y="102">to finish the other 90%.</tspan>
+    <tspan x="42" y="78">I have always found that plans are useless, but</tspan>
+<tspan x="42" y="102">planning is indispensable.</tspan>
   </text>
 
   <!-- Author & Sparkle -->
-  <text x="42" y="142" class="author-text">— Michael Abrash</text>
+  <text x="42" y="142" class="author-text">— Dwight D. Eisenhower</text>
 </svg>

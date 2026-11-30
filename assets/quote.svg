@@ -47,10 +47,10 @@
 
   <!-- Quote Body -->
   <text class="quote-text">
-    <tspan x="42" y="78">I have always found that plans are useless, but</tspan>
-<tspan x="42" y="102">planning is indispensable.</tspan>
+    <tspan x="42" y="78">Each new user of a new system uncovers a new class of</tspan>
+<tspan x="42" y="102">bugs.</tspan>
   </text>
 
   <!-- Author & Sparkle -->
-  <text x="42" y="142" class="author-text">— Dwight D. Eisenhower</text>
+  <text x="42" y="142" class="author-text">— Brian W. Kernighan</text>
 </svg>

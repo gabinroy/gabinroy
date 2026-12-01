@@ -47,10 +47,10 @@
 
   <!-- Quote Body -->
   <text class="quote-text">
-    <tspan x="42" y="78">Each new user of a new system uncovers a new class of</tspan>
-<tspan x="42" y="102">bugs.</tspan>
+    <tspan x="42" y="78">So-called “smart” software usually is the worst you</tspan>
+<tspan x="42" y="102">can imagine.</tspan>
   </text>
 
   <!-- Author & Sparkle -->
-  <text x="42" y="142" class="author-text">— Brian W. Kernighan</text>
+  <text x="42" y="142" class="author-text">— Christian Neukirchen</text>
 </svg>

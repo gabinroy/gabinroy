@@ -47,10 +47,10 @@
 
   <!-- Quote Body -->
   <text class="quote-text">
-    <tspan x="42" y="78">Programs must be written for people to read, and only</tspan>
-<tspan x="42" y="102">incidentally for machines to execute.</tspan>
+    <tspan x="42" y="78">Adding manpower to a late software project makes it</tspan>
+<tspan x="42" y="102">later.</tspan>
   </text>
 
   <!-- Author & Sparkle -->
-  <text x="42" y="142" class="author-text">— Harold Abelson</text>
+  <text x="42" y="142" class="author-text">— Frederick P. Brooks</text>
 </svg>

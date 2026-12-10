@@ -47,10 +47,9 @@
 
   <!-- Quote Body -->
   <text class="quote-text">
-    <tspan x="42" y="78">Adding manpower to a late software project makes it</tspan>
-<tspan x="42" y="102">later.</tspan>
+    <tspan x="42" y="78">Code is poetry written with logic.</tspan>
   </text>
 
   <!-- Author & Sparkle -->
-  <text x="42" y="142" class="author-text">— Frederick P. Brooks</text>
+  <text x="42" y="118" class="author-text">— Anonymous</text>
 </svg>

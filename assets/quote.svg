@@ -47,10 +47,9 @@
 
   <!-- Quote Body -->
   <text class="quote-text">
-    <tspan x="42" y="78">Of course, bad code can be cleaned up. But it&#x27;s</tspan>
-<tspan x="42" y="102">very expensive.</tspan>
+    <tspan x="42" y="78">RMS is to Unix, like Hitler [was] to Nietzsche.</tspan>
   </text>
 
   <!-- Author & Sparkle -->
-  <text x="42" y="142" class="author-text">— Robert C. Martin</text>
+  <text x="42" y="118" class="author-text">— Federico Benavento</text>
 </svg>

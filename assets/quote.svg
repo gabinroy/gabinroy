@@ -47,9 +47,9 @@
 
   <!-- Quote Body -->
   <text class="quote-text">
-    <tspan x="42" y="78">RMS is to Unix, like Hitler [was] to Nietzsche.</tspan>
+    <tspan x="42" y="78">We have persistant(sic) objects, they’re called files.</tspan>
   </text>
 
   <!-- Author & Sparkle -->
-  <text x="42" y="118" class="author-text">— Federico Benavento</text>
+  <text x="42" y="118" class="author-text">— Ken Thompson</text>
 </svg>

@@ -47,10 +47,10 @@
 
   <!-- Quote Body -->
   <text class="quote-text">
-    <tspan x="42" y="78">Software and cathedrals are much the same - first we</tspan>
-<tspan x="42" y="102">build them, then we pray.</tspan>
+    <tspan x="42" y="78">Software efficiency halves every 18 months,</tspan>
+<tspan x="42" y="102">compensating Moore’s Law.</tspan>
   </text>
 
   <!-- Author & Sparkle -->
-  <text x="42" y="142" class="author-text">— anonymous</text>
+  <text x="42" y="142" class="author-text">— May’s Law</text>
 </svg>

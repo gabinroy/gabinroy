@@ -47,10 +47,10 @@
 
   <!-- Quote Body -->
   <text class="quote-text">
-    <tspan x="42" y="78">Treat your code like poetry and take it to the edge of</tspan>
-<tspan x="42" y="102">the bare minimum.</tspan>
+    <tspan x="42" y="78">Sometimes the problem is to discover what the problem</tspan>
+<tspan x="42" y="102">is.</tspan>
   </text>
 
   <!-- Author & Sparkle -->
-  <text x="42" y="142" class="author-text">— Ilyo</text>
+  <text x="42" y="142" class="author-text">— Gordon Glegg</text>
 </svg>

@@ -47,10 +47,10 @@
 
   <!-- Quote Body -->
   <text class="quote-text">
-    <tspan x="42" y="78">Better train people and risk they leave - than do</tspan>
-<tspan x="42" y="102">nothing and risk they stay.</tspan>
+    <tspan x="42" y="78">If we have data, let&#x27;s look at data. If all we</tspan>
+<tspan x="42" y="102">have are opinions, let&#x27;s go with mine.</tspan>
   </text>
 
   <!-- Author & Sparkle -->
-  <text x="42" y="142" class="author-text">— anonymous</text>
+  <text x="42" y="142" class="author-text">— Jim Barksdale</text>
 </svg>

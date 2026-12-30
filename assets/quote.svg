@@ -47,11 +47,11 @@
 
   <!-- Quote Body -->
   <text class="quote-text">
-    <tspan x="42" y="78">You can’t have great software without a great team,</tspan>
-<tspan x="42" y="102">and most software teams behave like dysfunctional</tspan>
-<tspan x="42" y="126">families.</tspan>
+    <tspan x="42" y="78">Users who want critical bug fixes and new features</tspan>
+<tspan x="42" y="102">without actually upgrading their software also want</tspan>
+<tspan x="42" y="126">magic flying candy-dropping ponies.</tspan>
   </text>
 
   <!-- Author & Sparkle -->
-  <text x="42" y="166" class="author-text">— Jim McCarthy</text>
+  <text x="42" y="166" class="author-text">— chromatic</text>
 </svg>

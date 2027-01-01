@@ -47,10 +47,10 @@
 
   <!-- Quote Body -->
   <text class="quote-text">
-    <tspan x="42" y="78">Good programmers don&#x27;t just write programs. They</tspan>
-<tspan x="42" y="102">build a working vocabulary.</tspan>
+    <tspan x="42" y="78">The computer is incredibly fast, accurate, and stupid.</tspan>
+<tspan x="42" y="102">Man is incredibly slow, inaccurate, and brilliant.</tspan>
   </text>
 
   <!-- Author & Sparkle -->
-  <text x="42" y="142" class="author-text">— Guy Steele</text>
+  <text x="42" y="142" class="author-text">— Leo Cherne</text>
 </svg>
